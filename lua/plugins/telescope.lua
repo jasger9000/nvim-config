@@ -11,9 +11,14 @@ return {
 			desc = "Grep search"
 		}
 	},
+    config = function(opts)
+        require('telescope').setup(opts)
+        require('telescope').load_extension('fzy_native')
+    end,
+
 	dependencies = {
         'nvim-lua/plenary.nvim',
-        { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' },
+        { 'nvim-telescope/telescope-fzy-native.nvim' },
         'nvim-tree/nvim-web-devicons',
     }
 }
