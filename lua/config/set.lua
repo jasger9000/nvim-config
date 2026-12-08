@@ -24,4 +24,6 @@ vim.opt.updatetime = 50
 
 vim.opt.colorcolumn = "100"
 
+vim.opt.listchars = "space:·,tab:|->,trail:*"
+
 vim.g.mapleader = " "

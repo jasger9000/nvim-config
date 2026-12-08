@@ -51,6 +51,9 @@ vim.keymap.set("n", "<C-K>", "<cmd>:bn<CR>")
 -- replace highlighted
 vim.keymap.set("n", "<leader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]])
 
+-- toggle display whitespace
+vim.keymap.set("n", "<leader>tws", function () vim.o.list = not vim.o.list end)
+
 -- toggle boolean with opposite
 vim.keymap.set("n", "tb", function ()
     local word = vim.fn.expand('<cword>')
